@@ -1,0 +1,12 @@
+# Saidas geradas por executar_tudo.py
+analise/tabela*.csv
+analise/_logs/
+analise/inspecao_discursos/
+figuras/
+figuras_artigo/
+
+# Arquivos do Python e do sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
